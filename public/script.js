@@ -271,7 +271,7 @@ async function loadOwnerCenters() {
   if (!token) return;
 
   try {
-    const res = await fetch(API + "/my-centers", {
+    const res = await fetch(`http://localhost:5000/my-centers`, {
       headers: { Authorization: "Bearer " + token }
     });
     const data = await res.json();
@@ -307,6 +307,7 @@ async function loadOwnerCenters() {
     console.log("Error:", err);
   }
 }
+
 async function editCenter(id) {
   const newName = prompt("Enter new Center Name:");
   const newFee = prompt("Enter new Fee:");

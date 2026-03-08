@@ -121,20 +121,26 @@ app.get("/centers", async (req, res) => {
 });
 
 /* ================= GET OWNER CENTERS ================= */
-app.get("/my-centrs", verifyToken, async (req, res) => {
-  try {
-    if (req.user.role !== "owner")
-      return res.status(403).json({ message: "Only Owner can view their centers" });
+/* ================= GET OWNER CENTERS ================= */
+app.get("/my-centers", verifyToken, async (req, res) => {
+    try {
+        if (req.user.role !== "owner")
+            return res.status(403).json({ message: "Only Owner can view their centers" });
 
-    const ownerId=new mongoose.Types.ObjectId(req.user.id);
-    const centers = await Center.find({ ownerId: ownerId }).lean();
+        const ownerId = new mongoose.Types.ObjectId(req.user.id);
+        const centers = await Center.find({ ownerId: ownerId }).lean();
 
-    console.log("Found Centers Count:", centers.length); // ടെർമിനലിൽ കൗണ്ട് വരുന്നുണ്ടോ എന്ന് നോക്കുക
-    res.json(centers);
-  } catch (err) {
-    console.error(err);
-    res.status(500).json({ message: "Server Error" });
-  }
+        console.log("Found Centers Count:", centers.length);
+        res.json(centers);
+    } catch (err) {
+        console.error(err);
+        res.status(500).json({ message: "Server Error" });
+    }
+});
+
+
+app.get("/test", (req, res) => {
+    res.json({ message: "Server is working perfectly!" });
 });
 /* ================= GET OWNER CENTERS ================= */
 /*app.get("/my-centers", verifyToken, async (req, res) => {
