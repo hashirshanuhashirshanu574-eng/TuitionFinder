@@ -1,4 +1,4 @@
-const API = "http://localhost:5000";
+const API = "https://tuitionfinder.onrender.com";
 
 /* ================= HERO CAROUSEL ================= */
 const quotes = [
@@ -271,7 +271,7 @@ async function loadOwnerCenters() {
   if (!token) return;
 
   try {
-    const res = await fetch(`http://localhost:5000/my-centers`, {
+    const res = await fetch(`https://tuitionfinder.onrender.com/my-centers`, {
       headers: { Authorization: "Bearer " + token }
     });
     const data = await res.json();
