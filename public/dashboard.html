@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard - TuitionFinder</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<!-- HEADER -->
+
+<header class="dashboard-header">
+
+<h2>🎓 TuitionFinder Dashboard</h2>
+
+<button onclick="logout()" class="logout-btn">
+Logout
+</button>
+
+</header>
+
+
+<!-- WELCOME -->
+
+<div class="welcome-pill">
+  Welcome, <span id="userName"></span>
+</div>
+<section class="stats">
+    <div class="stat-card">
+        <h3 id="centerCount">0</h3>
+        <p>Total Centers</p>
+    </div>
+    <div class="stat-card" id="enquiryStatCard" style="display:none;">
+        <h3 id="enquiryCount">0</h3>
+        <p>Total Enquiries</p>
+    </div>
+</section>
+
+<section id="addCenterSection" style="display:none">
+    <h2>Add New Center</h2>
+    <input id="centerName" placeholder="Center Name">
+    <input id="district" placeholder="District">
+    <input id="course" placeholder="Course">
+    <input id="fee" placeholder="Monthly Fee">
+    <input id="contact" placeholder="Contact Number">
+    <button onclick="addCenter()">Add Center</button>
+</section>
+
+<section class="filters" id="studentFilterSection" style="display:none;">
+    <input id="districtFilter" placeholder="Filter by district">
+    <input id="courseFilter" placeholder="Filter by course">
+    <button onclick="loadCenters()">Search</button>
+</section>
+
+<section id="enquiry-section" style="display:none;">
+    <h2>Received Enquiries</h2>
+    
+    <div id="enquiry-list" class="enquiry-container">
+        </div>
+</section>
+
+<div id="centerListDisplay">
+    <h2 class="section-title" id="listTitle">Centers</h2>
+    <div id="centerList" class="center-grid"></div>
+</div>
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

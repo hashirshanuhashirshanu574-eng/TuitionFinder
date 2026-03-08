@@ -1,0 +1,33 @@
+1.header->logo+TuitionFinder   login   register
+
+2.text caruasel
+
+3.Find the Perfect(color 1) Tution Center(colour 2)
+
+[ithinu thazhe give this message]
+Search and discover quality tuition centers near you.Filter by district,course,and connect directly.
+
+4.Get started(button in center when click here goto register page,)
+[thazhe]
+login(button in centre when click here goto login page)
+
+5.some message with logo
+ a.logo+search&filter
+Find centers by district and course instantly
+
+b.logo+Quality Centers
+verified tuition centers with detailed info
+
+c.logo+Direct Enquiry
+Connect with centers and get quick responses
+
+
+6.Browse Centers
+
+district type search bar
+course type search bar
+
+shows addded centers with details
+
+
+7.footer

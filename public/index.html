@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TuitionFinder | Home</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+<!-- HEADER / NAVBAR -->
+<header class="header">
+  <div class="logo">🎓TuitionFinder </div>
+  <nav class="nav-links">
+    <a href="login.html" class="btn-login">Login</a>
+    <a href="register.html" class="btn-register">Register</a>
+  </nav>
+</header>
+
+<!-- HERO / CAROUSEL -->
+<section class="hero">
+  <div class="carousel">
+    <div id="quote" class="quote">"Education is the key to success."</div>
+  </div>
+  <h1>Find the <span class="highlight1">Perfect</span> <span class="highlight2">Tuition Center</span></h1>
+  <p class="hero-sub">Search and discover quality tuition centers near you. Filter by district, course, and connect directly.</p>
+  <div class="hero-btns">
+    <a href="register.html" class="btn-primary">Get Started</a>
+    <a href="login.html" class="btn-secondary">Login</a>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="feature-card">
+    <div class="feature-icon">🔍</div>
+    <h3>Search & Filter</h3>
+    <p>Find centers by district and course instantly.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon">✅</div>
+    <h3>Quality Centers</h3>
+    <p>Verified tuition centers with detailed info.</p>
+  </div>
+  <div class="feature-card">
+    <div class="feature-icon">📩</div>
+    <h3>Direct Enquiry</h3>
+    <p>Connect with centers and get quick responses.</p>
+  </div>
+</section>
+
+<!-- BROWSE CENTERS -->
+<section class="browse">
+  <h2>Browse Centers</h2>
+  <div class="search-filters">
+    <select id="loc">
+      <option value="">Select District</option>
+      <option>Thiruvananthapuram</option>
+      <option>Kollam</option>
+      <option>Pathanamthitta</option>
+      <option>Alappuzha</option>
+      <option>Kottayam</option>
+      <option>Idukki</option>
+      <option>Ernakulam</option>
+      <option>Thrissur</option>
+      <option>Palakkad</option>
+      <option>Malappuram</option>
+      <option>Kozhikode</option>
+      <option>Wayanad</option>
+      <option>Kannur</option>
+      <option>Kasaragod</option>
+    </select>
+    <select id="course">
+      <option value="">Select Course</option>
+      <option>10</option>
+      <option>+2</option>
+      <option>Diploma</option>
+      <option>Degree</option>
+    </select>
+    <button onclick="loadCenters()">Search</button>
+  </div><br>
+
+<center><p class="warning-text"> ⓘ To learn more about the platforms you need, please <span class="register-text">register</span></p></center><br>
+  <ul id="centerList" class="center-list"></ul>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-content">
+    <h3>TuitionFinder</h3>
+    <p>Find the best tuition centers near you easily and quickly.</p>
+    <p class="copy">© 2026 TuitionFinder | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  font-family:Arial;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#6366f1,#22c55e);
+}
+
+.register-box{
+  width:380px;
+  background:white;
+  padding:40px;
+  border-radius:18px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.2);
+  text-align:center;
+}
+
+.logo{
+  font-size:26px;
+  font-weight:bold;
+  color:#4f46e5;
+  margin-bottom:10px;
+}
+
+.register-box h1{
+  font-size:28px;
+  margin-bottom:5px;
+}
+
+.subtitle{
+  color:#666;
+  margin-bottom:25px;
+}
+
+.register-box input,
+.register-box select{
+  width:100%;
+  padding:12px;
+  margin-bottom:14px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  outline:none;
+}
+
+.register-box input:focus,
+.register-box select:focus{
+  border:1px solid #4f46e5;
+}
+
+.register-btn{
+  width:100%;
+  padding:13px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(90deg,#4f46e5,#22c55e);
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.register-btn:hover{
+  transform:scale(1.03);
+}
+
+.login-text{
+  margin-top:15px;
+}
+
+.login-text a{
+  color:#4f46e5;
+  text-decoration:none;
+  font-weight:bold;
+}
